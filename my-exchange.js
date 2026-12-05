@@ -177,6 +177,7 @@ class MyExchange extends Obj {
       "BUSD",
       "USDT",
       "USDC",
+      "USDF",
       "TUSD",
       "DAI",
       "UST",
